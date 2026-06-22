@@ -1,0 +1,17 @@
+# Go build artifacts
+*.exe
+*.test
+*.out
+
+# Generated proto files — committed intentionally for convenience,
+# so we uncomment the line below if you want to force-regenerate them.
+# pb/*.pb.go
+
+# Local data directories created during single-node testing
+/data/
+/tmp/
+
+# Editor
+.vscode/
+.idea/
+*.swp
